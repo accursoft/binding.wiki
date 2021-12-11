@@ -1,5 +1,3 @@
-# Papers
-
 - [Graphical User Interfaces in Haskell](Graphical%20User%20Interfaces%20in%20Haskell.pdf)
     - [Slides](Slides.pdf)
 	- [Transcript](Transcript.pdf)
