@@ -1,4 +1,4 @@
-## GUI Data Binding for Haskell
+# GUI Data Binding for Haskell
 
 Bind [mutable data](http://hackage.haskell.org/packages/archive/binding-core/0.2.1/doc/html/Data-Variable.html) and [lists](http://hackage.haskell.org/packages/archive/binding-core/0.2.1/doc/html/Data-Binding-List.html) to `IO` objects, such as [Gtk2Hs](http://hackage.haskell.org/packages/archive/binding-gtk/0.2.1/doc/html/Graphics-UI-Gtk-Binding.html) or [WxHaskell](http://hackage.haskell.org/packages/archive/binding-wx/0.2/doc/html/Graphics-UI-WX-Binding.html) widgets.
 
